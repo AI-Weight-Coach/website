@@ -1,5 +1,39 @@
 [
   {
+    "title": "Intermittent Fasting for Weight Loss: A Comprehensive Guide",
+    "slug": "intermittent-fasting-for-weight-loss",
+    "excerpt": "Intermittent fasting for weight loss involves cycling between periods of eating and fasting, which can reduce overall calorie intake and promote metabolic shifts that support fat burning.",
+    "category": "nutrition_science",
+    "search_query": "intermittent fasting for weight loss",
+    "published_at": "2026-12-01T06:00:15.312740+00:00",
+    "reading_time_min": 7,
+    "meta_title": "Intermittent Fasting for Weight Loss: Your Complete Guide",
+    "meta_description": "Discover how intermittent fasting can aid weight loss by reducing calorie intake and boosting metabolism. Learn popular methods, safety tips, and practical advice.",
+    "keywords": "intermittent fasting, weight loss, IF methods, fasting benefits, calorie reduction, metabolic health, fat burning, AI Weight Coach",
+    "linked_micros": [
+      {
+        "type": "fasting",
+        "slug": "intermittent-fasting-and-gut-health",
+        "name": "Intermittent Fasting and Gut Health"
+      },
+      {
+        "type": "conditions",
+        "slug": "understanding-insulin-resistance",
+        "name": "Understanding Insulin Resistance"
+      },
+      {
+        "type": "diets",
+        "slug": "calorie-deficit-strategies",
+        "name": "Calorie Deficit Strategies"
+      },
+      {
+        "type": "meal-plans",
+        "slug": "high-protein-low-calor",
+        "name": "High-Protein Low-Calorie Meal Plans"
+      }
+    ]
+  },
+  {
     "title": "Why Do I Crave Sugar When I Wake Up?",
     "slug": "why-do-i-crave-sugar-when-i-wake-up",
     "excerpt": "Morning sugar cravings often stem from low blood sugar after an overnight fast, hormonal fluctuations, or ingrained habits. Your body seeks a quick energy boost.",

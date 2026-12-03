@@ -1,5 +1,34 @@
 [
   {
+    "title": "Intermittent Fasting for Weight Loss",
+    "slug": "intermittent-fasting-for-weight-loss",
+    "excerpt": "Intermittent fasting for weight loss works primarily by restricting your eating window, which naturally reduces daily calorie intake and improves metabolic flexibility.",
+    "category": "practical_tips",
+    "search_query": "intermittent fasting for weight loss",
+    "published_at": "2026-12-03T06:00:04.471867+00:00",
+    "reading_time_min": 4,
+    "meta_title": "Intermittent Fasting for Weight Loss: Does It Really Work?",
+    "meta_description": "Discover how intermittent fasting for weight loss works, the best schedules to try, potential health benefits, and important safety tips.",
+    "keywords": "intermittent fasting, weight loss, fasting schedules, 16 8 method, metabolic health, calorie deficit, nutrition science",
+    "linked_micros": [
+      {
+        "type": "fasting",
+        "slug": "intermittent-fasting-and-gut-health",
+        "name": "Intermittent Fasting and Gut Health"
+      },
+      {
+        "type": "diets",
+        "slug": "calorie-deficit-strategies",
+        "name": "Calorie Deficit Strategies"
+      },
+      {
+        "type": "myths",
+        "slug": "metabolism-myths-debunked",
+        "name": "Metabolism Myths Debunked"
+      }
+    ]
+  },
+  {
     "title": "How to Break Poor Eating Habits",
     "slug": "how-to-break-poor-eating-habits",
     "excerpt": "Learn how to break poor eating habits by identifying triggers, replacing emotional eating patterns with mindful choices, and utilizing structured tracking tools.",

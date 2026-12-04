@@ -1,5 +1,21 @@
 [
   {
+    "name": "Insulin Resistance",
+    "slug": "understanding-insulin-resistance",
+    "primary_stat": "8.5",
+    "primary_unit": "rating /10",
+    "primary_context": "overall effectiveness for insulin resistance management",
+    "search_query": "insulin resistance",
+    "published_at": "2026-12-04T06:00:04.824956+00:00",
+    "meta_description": "8.5/10 rating for the Insulin Resistance Diet. Learn pros, cons, weight loss rates, and how to safely manage blood sugar for better health.",
+    "linked_blogs": [
+      {
+        "slug": "best-foods-for-weight-loss-with-pcos",
+        "title": "Best Foods for Weight Loss with PCOS"
+      }
+    ]
+  },
+  {
     "name": "Micro Habits for Sustainable Weight Loss",
     "slug": "micro-habits-for-sustainable-weight-loss",
     "primary_stat": "9",

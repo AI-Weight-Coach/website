@@ -36,6 +36,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://aiweightcoach.app/blog/high-protein-low-calorie-meals-fast-food.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aiweightcoach.app/blog/how-to-lose-weight-at-the-gym-fast.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -3477,6 +3483,12 @@
     <loc>https://aiweightcoach.app/fast-food/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aiweightcoach.app/fast-food/high-protein-fast-food-options.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://aiweightcoach.app/protein/</loc>

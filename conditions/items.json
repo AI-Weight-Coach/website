@@ -1,5 +1,21 @@
 [
   {
+    "name": "Water Retention and Water Gain",
+    "slug": "water-retention-and-water-gain",
+    "primary_stat": "Up to 5",
+    "primary_unit": "lbs",
+    "primary_context": "sudden daily fluctuation possible",
+    "search_query": "water retention and water gain",
+    "published_at": "2026-12-09T18:00:05.253443+00:00",
+    "meta_description": "Up to 5 lbs of sudden weight fluctuation can be caused by water retention. Learn dietary, exercise, and medical management strategies.",
+    "linked_blogs": [
+      {
+        "slug": "how-to-lose-face-fat-effectively",
+        "title": "How to Lose Face Fat Effectively"
+      }
+    ]
+  },
+  {
     "name": "Understanding Gastritis",
     "slug": "understanding-gastritis",
     "primary_stat": "Variable",

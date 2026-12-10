@@ -1,5 +1,29 @@
 [
   {
+    "title": "Why Do I Gain Weight So Quickly?",
+    "slug": "why-do-i-gain-weight-so-quickly",
+    "excerpt": "Rapid weight gain is usually caused by temporary water retention, hormonal shifts, increased sodium intake, or stress, rather than sudden fat accumulation.",
+    "category": "nutrition_science",
+    "search_query": "why do i gain weight so quickly",
+    "published_at": "2026-12-10T12:00:04.788078+00:00",
+    "reading_time_min": 4,
+    "meta_title": "Why Do I Gain Weight So Quickly? Causes & Facts",
+    "meta_description": "Wondering why you gain weight so quickly? Discover the real reasons behind sudden scale jumps, from water retention to hormones.",
+    "keywords": "rapid weight gain, sudden weight gain, water retention, scale weight fluctuations, weight loss coaching, why am I gaining weight",
+    "linked_micros": [
+      {
+        "type": "conditions",
+        "slug": "water-retention-and-water-gain",
+        "name": "Water Retention and Water Gain"
+      },
+      {
+        "type": "diets",
+        "slug": "calorie-deficit-strategies",
+        "name": "Calorie Deficit Strategies"
+      }
+    ]
+  },
+  {
     "title": "How Stress Affects Body Weight",
     "slug": "how-stress-affects-body-weight",
     "excerpt": "Stress affects body weight by triggering hormonal shifts like cortisol surges that increase appetite, promote fat storage, and disrupt sleep, making weight management harder.",

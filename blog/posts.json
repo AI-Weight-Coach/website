@@ -1,5 +1,34 @@
 [
   {
+    "title": "How Stress Affects Body Weight",
+    "slug": "how-stress-affects-body-weight",
+    "excerpt": "Stress affects body weight by triggering hormonal shifts like cortisol surges that increase appetite, promote fat storage, and disrupt sleep, making weight management harder.",
+    "category": "behavior_psychology",
+    "search_query": "how stress affects body weight",
+    "published_at": "2026-12-10T06:00:04.892371+00:00",
+    "reading_time_min": 4,
+    "meta_title": "How Stress Affects Body Weight: Hormones, Cravings & More",
+    "meta_description": "Learn how stress affects body weight through cortisol surges, increased cravings, and sleep disruption, plus tips to manage stress for better health.",
+    "keywords": "how stress affects body weight, cortisol and weight gain, stress and metabolism, emotional eating, stress management weight loss",
+    "linked_micros": [
+      {
+        "type": "workouts",
+        "slug": "stress-reducing-workouts",
+        "name": "Stress-Reducing Workouts"
+      },
+      {
+        "type": "myths",
+        "slug": "the-myth-that-stress-doesnt-affect-weight-loss",
+        "name": "The Myth That Stress Doesn't Affect Weight Loss"
+      },
+      {
+        "type": "conditions",
+        "slug": "emotional-eating-and-weight-gain",
+        "name": "Emotional Eating and Weight Gain"
+      }
+    ]
+  },
+  {
     "title": "How to Lose Face Fat Effectively",
     "slug": "how-to-lose-face-fat-effectively",
     "excerpt": "Learn how to lose face fat effectively through a combination of overall weight loss, proper hydration, facial exercises, and balanced nutrition.",

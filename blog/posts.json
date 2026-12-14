@@ -1,5 +1,34 @@
 [
   {
+    "title": "Strength Training for Beginners and Seniors",
+    "slug": "strength-training-for-beginners-and-seniors",
+    "excerpt": "Strength training for beginners and seniors is a safe, effective way to build muscle, boost metabolism, and improve mobility. Learn how to start today.",
+    "category": "exercise_and_weight",
+    "search_query": "strength training for beginners and seniors",
+    "published_at": "2026-12-14T18:00:05.540333+00:00",
+    "reading_time_min": 4,
+    "meta_title": "Strength Training for Beginners and Seniors: A Safe Guide",
+    "meta_description": "Discover how strength training for beginners and seniors safely builds muscle, improves mobility, and supports healthy aging. Get started today.",
+    "keywords": "strength training for beginners and seniors, senior fitness, beginner weight lifting, strength exercises for older adults, build muscle after 50, safe workouts for seniors",
+    "linked_micros": [
+      {
+        "type": "exercises",
+        "slug": "strength-and-balance-exercises-for-seniors",
+        "name": "Strength and Balance Exercises for Seniors"
+      },
+      {
+        "type": "conditions",
+        "slug": "understanding-osteoporosis",
+        "name": "Understanding Osteoporosis"
+      },
+      {
+        "type": "workouts",
+        "slug": "strength-training-workouts",
+        "name": "Strength Training Workouts"
+      }
+    ]
+  },
+  {
     "title": "Best Exercise to Burn Fat and Lose Weight",
     "slug": "best-exercise-to-burn-fat-and-lose-weight",
     "excerpt": "The best exercise to burn fat and lose weight is a combination of high-intensity interval training (HIIT) and strength training, as this duo maximizes calorie burn and preserves lean muscle mass.",

@@ -1,5 +1,34 @@
 [
   {
+    "title": "Healthy Meal Prep for Weight Loss",
+    "slug": "healthy-meal-prep-for-weight-loss",
+    "excerpt": "Healthy meal prep for weight loss involves planning, portioning, and cooking nutrient-dense, calorie-controlled meals in advance to stay consistent with your goals.",
+    "category": "meal_planning",
+    "search_query": "healthy meal prep for weight loss",
+    "published_at": "2026-12-24T12:00:05.826970+00:00",
+    "reading_time_min": 6,
+    "meta_title": "Healthy Meal Prep for Weight Loss: Ultimate Guide",
+    "meta_description": "Learn healthy meal prep for weight loss with practical tips, portion control strategies, and a step-by-step guide to keep your goals on track.",
+    "keywords": "healthy meal prep, weight loss meal plan, batch cooking, calorie control, nutrition, portion control, weight loss tips",
+    "linked_micros": [
+      {
+        "type": "meal-plans",
+        "slug": "meal-planning-strategies",
+        "name": "Meal Planning Strategies"
+      },
+      {
+        "type": "diets",
+        "slug": "calorie-deficit-strategies",
+        "name": "Calorie Deficit Strategies"
+      },
+      {
+        "type": "recipes",
+        "slug": "healthy-weight-loss-recipes",
+        "name": "Healthy Weight Loss Recipes"
+      }
+    ]
+  },
+  {
     "title": "How to Reduce Bloating and Belly Fat",
     "slug": "how-to-reduce-bloating-and-belly-fat",
     "excerpt": "To reduce bloating and belly fat, combine a calorie deficit for fat loss with dietary and lifestyle adjustments to eliminate digestive water retention and gas.",

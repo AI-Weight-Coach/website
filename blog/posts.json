@@ -1,5 +1,34 @@
 [
   {
+    "title": "Body Recomp: How to Eat for Muscle Gain and Fat Loss",
+    "slug": "body-recomp-how-to-eat",
+    "excerpt": "To master body recomp, eat at a slight caloric deficit or maintenance, consume high protein (0.8-1g per lb), and focus on strength training.",
+    "category": "nutrition_science",
+    "search_query": "body recomp how to eat",
+    "published_at": "2026-12-30T18:00:05.042915+00:00",
+    "reading_time_min": 5,
+    "meta_title": "Body Recomp: How to Eat for Muscle Gain & Fat Loss",
+    "meta_description": "Learn how to eat for body recomp. Discover ideal calorie targets, protein requirements, and macro strategies to build muscle and lose fat.",
+    "keywords": "body recomp how to eat, body recomposition diet, macros for body recomp, calorie intake for body recomp, build muscle lose fat nutrition",
+    "linked_micros": [
+      {
+        "type": "diets",
+        "slug": "calorie-deficit-strategies",
+        "name": "Calorie Deficit Strategies"
+      },
+      {
+        "type": "protein",
+        "slug": "dietary-protein-for-muscle-gain",
+        "name": "Dietary Protein for Muscle Gain"
+      },
+      {
+        "type": "workouts",
+        "slug": "strength-training-workouts",
+        "name": "Strength Training Workouts"
+      }
+    ]
+  },
+  {
     "title": "How Much Should I Walk to Lose Weight in Steps",
     "slug": "how-much-should-i-walk-to-lose-weight-in-steps",
     "excerpt": "To lose weight by walking, aim for 7,000 to 10,000 steps daily while maintaining a mild caloric deficit. Consistency matters more than hitting a single magic number.",
